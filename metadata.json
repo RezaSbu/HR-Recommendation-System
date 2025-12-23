@@ -1,0 +1,5 @@
+{
+  "name": "HR Intellect Pro: AI Recruitment Engine",
+  "description": "An advanced HR recruitment pipeline that utilizes Gemini AI to map ontologies, construct feature graphs, and perform hybrid reasoning to match candidates with job positions with full explainability.",
+  "requestFramePermissions": []
+}
